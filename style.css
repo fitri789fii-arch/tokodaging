@@ -1,0 +1,17 @@
+/*
+Theme Name: Nusantara Meat & Butcher
+Theme URI: https://pasarUMKM.id
+Author: Nusantara Meat Developer
+Author URI: https://pasarUMKM.id
+Description: Tema WordPress E-Commerce Toko Daging Lengkap (Sapi, Ayam, Kambing, Bebek, Seafood, Olahan Frozen) dengan foto daging asli di setiap halaman kategori jenis daging dan keranjang belanja, serta pembayaran QRIS & COD.
+Version: 1.2.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nusantara-meat
+Tags: e-commerce, food-and-drink, custom-colors, one-column
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+}
